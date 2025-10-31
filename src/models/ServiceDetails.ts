@@ -3,4 +3,6 @@ export default class ServiceDetails{
   descriptions: string[] = [];
   features: string[] = [];
   price: number = 0;
+  priceAltText?: string;
+  priceToolTip?: string;
 }

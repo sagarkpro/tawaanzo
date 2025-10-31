@@ -33,7 +33,9 @@ export const services: Service[] = [
           "Strict regulatory compliance ensures transparency",
           "Separate legal identity & perpetual succession"
         ],
-        price: 0 // Custom pricing
+        price: 0,
+        priceAltText: "Learn More",
+        priceToolTip: "We'll Build a Custom Plan Just For You."
       },
       {
         name: "One Person Company",
