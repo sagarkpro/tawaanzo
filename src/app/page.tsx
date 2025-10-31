@@ -7,9 +7,9 @@ import { lobster } from "@/fonts/Lobster";
 
 export default async function Home() {
   return (
-    <div className="p-4 w-full flex flex-wrap justify-center items-stretch">
-      <div className="mt-8">
-        <h1 className={`text-primary font-semibold text-3xl my-4 ${lobster.className}`}>Who We Are</h1>
+    <div className="p-4 w-full flex flex-wrap justify-center items-stretch text-lg font-medium">
+      <div className="">
+        <h1 className={`text-primary font-semibold text-4xl my-4 ${lobster.className}`}>Who We Are</h1>
         <p className="text-justify my-4">
           We aim to be your &ldquo;one-stop shop&rdquo; for all your needs, whether it&apos;s setting up a business in various jurisdictions, managing Intellectual Property Rights (IPR), obtaining government licenses, or providing post-incorporation compliance solutions. Our services include advisory on business setup, accounting, taxation, and other related professional matters.
         </p>

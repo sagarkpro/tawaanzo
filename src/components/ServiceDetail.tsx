@@ -5,17 +5,17 @@ import { FaCheckCircle } from 'react-icons/fa'
 export default function ServiceDetailComponent(props: { service: ServiceDetails }) {
   return (
     <div className='rounded-xl p-4 w-full shadow-[0_0px_7px_rgba(0,0,0,0.4)] h-full flex flex-col'>
-      <h1 className='text-xl font-medium px-2 text-primary'>{props.service.name}</h1>
+      <h1 className='text-2xl font-semibold px-2 text-primary'>{props.service.name}</h1>
       
       {
         props.service.descriptions.map((description, index) => {
           return(
-            <p className='text-justify px-2 mt-4' key={`desc-${index}`}>{description}</p>
+            <p className='text-justify px-2 mt-4' key={"desc" + index}>{description}</p>
           )
         })
       }
 
-      <ul className='p-6'>
+      <ul className='p-6 pl-2'>
         {
           props.service.features.map((feature) => {
             return (

@@ -11,19 +11,19 @@ export default async function StartBusiness({ params }: { params: Promise<{ serv
 	const { serviceId } = await params;
 	const service: Service | undefined = services.find((service) => service.id == serviceId);
 
-	console.log(serviceId);
-	console.log(service);
-
 	return (
 		<div className="w-full flex justify-center p-4 h-full">
 			{service ? (
-				<div className="max-w-[1000px] flex 2xs:flex-col sm:flex-row justify-center flex-wrap">
+				<div className="flex 2xs:flex-col sm:flex-row justify-center flex-wrap font-medium">
 					<div className="w-full p-4">
 						<div className="flex flex-col w-full p-4 my-4 mb-0 font-medium rounded-xl shadow-[0_0px_7px_rgba(0,0,0,0.4)]">
-							<h1 className={`text-2xl ${lobster.className} text-primary my-2`}>{service?.name}</h1>
+							<h1 className={`text-3xl ${lobster.className} text-primary my-2`}>{service?.name}</h1>
 							<h2 className={`text-lg m-2`}>
 								{service?.heading}
-								<div className="p-4 py-2 text-base">- {service?.subHeading}</div>
+								{
+									service?.subHeading &&
+									<div className="p-4 py-2">- {service?.subHeading}</div>
+								}
 							</h2>
 						</div>
 					</div>

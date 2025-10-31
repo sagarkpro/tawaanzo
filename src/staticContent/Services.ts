@@ -3,9 +3,9 @@ import Service from "@/models/Service";
 export const services: Service[] = [
   {
     id: "start-business",
-    name: "Start Business",
-    heading: "Start Your Business with Confidence",
-    subHeading: "Expert Guidance for Setting Up Your Business Entity in India.",
+    name: "Start Your Business",
+    heading: "Start Your Business with Confidence, Get Expert Guidance for Setting Up Your Business Entity in India.",
+    subHeading: "",
     cta: "Book a Free Consultation.",
     types: [
       {

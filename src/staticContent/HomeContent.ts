@@ -13,7 +13,7 @@ export const HomeContent: ServiceSummary[] = [
       "Proprietorship Firm"
     ],
     price: 2999,
-    href: "/start-business"
+    href: "/services/start-business"
   },
   {
     title: "GST Registration",
@@ -25,7 +25,7 @@ export const HomeContent: ServiceSummary[] = [
       "FSSAI Food License"
     ],
     price: 799,
-    href: "/registration"
+    href: "/services/registration"
   },
   {
     title: "Trademark Registration",
@@ -41,7 +41,7 @@ export const HomeContent: ServiceSummary[] = [
       "Trademark Assignment"
     ],
     price: 1999,
-    href: "/trademark"
+    href: "/services/trademark"
   },
   {
     title: "Accounting & Taxes",
@@ -58,6 +58,6 @@ export const HomeContent: ServiceSummary[] = [
       // "Input Tax Credit (ITC) Reconciliation"
     ],
     price: 999,
-    href: "/accounting-taxes"
+    href: "/services/accounting-taxes"
   }
 ];
